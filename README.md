@@ -4,8 +4,8 @@ A high-performance Product & Inventory Management Portal built with **Next.js (A
 
 | | |
 |---|---|
-| **Live demo (Vercel)** | _Deployment pending — link will be added after `vercel deploy`_ |
-| **GitHub repository** | _Repository pending — link will be added after pushing to GitHub_ |
+| **Live demo (Vercel)** | [ifg-kappa.vercel.app](https://ifg-kappa.vercel.app/products) |
+| **GitHub repository** | [github.com/annaaz/IFG](https://github.com/annaaz/IFG) |
 | **Local dev** | `npm install` → `npm run dev` → http://localhost:3000 |
 
 ---
