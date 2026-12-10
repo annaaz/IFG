@@ -3,7 +3,7 @@ import { http, HttpResponse } from "msw";
 export const createdProductResponse = {
   id: 101,
   title: "Cedar Desk Lamp",
-  brand: "Northstock",
+  brand: "Indonesia Finance Group",
   category: "lighting",
   description: "A compact lamp with a warm brass finish for workbenches.",
   price: 48,

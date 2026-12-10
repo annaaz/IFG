@@ -16,7 +16,7 @@ const sample: Product = {
   discountPercentage: 0,
   rating: 5,
   stock: 4,
-  brand: "Northstock",
+  brand: "Indonesia Finance Group",
   sku: "SKU-LAM-1001",
   weight: 1,
   dimensions: { width: 1, height: 1, depth: 1 },

@@ -123,16 +123,20 @@ export function ProductDirectory() {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+      <div className="flex flex-col gap-4 border-b border-stone-200/70 pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-xs uppercase tracking-[0.25em] text-[#8a7344]">
+          <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-[#8a7344]">
+            <span className="h-px w-6 bg-[#c5b48a]" aria-hidden />
             Live catalog
           </p>
-          <h1 className="font-serif text-4xl text-stone-900">Inventory directory</h1>
+          <h1 className="mt-2 font-serif text-4xl tracking-tight text-stone-900 sm:text-5xl">
+            Inventory{" "}
+            <em className="text-[#3d5a46] not-italic">directory</em>
+          </h1>
         </div>
-        <p className="max-w-sm text-sm text-stone-500">
-          Search, category, sort, and page stay in the URL, Redux, and API cache so
-          a refresh or shared link restores this exact view.
+        <p className="max-w-sm text-sm leading-relaxed text-stone-500">
+          Search, category, sort, and page stay in the URL, Redux, and API cache
+          so a refresh or shared link restores this exact view.
         </p>
       </div>
 

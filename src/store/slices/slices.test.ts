@@ -79,13 +79,13 @@ describe("draftSlice", () => {
     store.dispatch(setWizardStep(2));
     store.dispatch(
       hydrateDraft({
-        values: { ...emptyWizardValues, brand: "Northstock" },
+        values: { ...emptyWizardValues, brand: "Indonesia Finance Group" },
         step: 0,
         savedAt: "now",
       }),
     );
     expect(store.getState().draft.promptVisible).toBe(true);
-    expect(store.getState().draft.values.brand).toBe("Northstock");
+    expect(store.getState().draft.values.brand).toBe("Indonesia Finance Group");
     store.dispatch(acceptDraftPrompt());
     expect(store.getState().draft.promptVisible).toBe(false);
     store.dispatch(discardDraft());

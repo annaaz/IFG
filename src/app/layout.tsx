@@ -15,7 +15,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Northstock · Product & Inventory Portal",
+  title: "Indonesia Finance Group · Product & Inventory Portal",
   description:
     "High-performance inventory directory with DummyJSON, RTK Query, and a multi-step product wizard.",
 };

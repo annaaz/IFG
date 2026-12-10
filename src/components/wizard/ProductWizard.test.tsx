@@ -21,7 +21,7 @@ describe("ProductWizard integration", () => {
     renderWithStore(<ProductWizard />);
 
     await user.type(screen.getByLabelText(/product title/i), "Cedar Desk Lamp");
-    await user.type(screen.getByLabelText(/^brand$/i), "Northstock");
+    await user.type(screen.getByLabelText(/^brand$/i), "Indonesia Finance Group");
     await user.selectOptions(
       screen.getByLabelText(/category/i),
       "lighting",

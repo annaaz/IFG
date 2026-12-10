@@ -1,4 +1,4 @@
-# Northstock — Product & Inventory Portal
+# Indonesia Finance Group — Product & Inventory Portal
 
 A high-performance Product & Inventory Management Portal built with **Next.js (App Router)**, **React 19**, **TypeScript (strict)**, **Redux Toolkit + RTK Query**, **React Hook Form + Yup**, and **pure Tailwind CSS**. It connects to the public [DummyJSON](https://dummyjson.com) REST API for real product data, featuring a fully synchronized inventory directory and a multi-step product creation wizard.
 

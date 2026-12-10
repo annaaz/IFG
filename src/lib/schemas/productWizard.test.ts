@@ -9,7 +9,7 @@ import {
 const validBase = {
   ...emptyWizardValues,
   title: "Cedar Desk Lamp",
-  brand: "Northstock",
+  brand: "Indonesia Finance Group",
   category: "lighting",
   description: "A compact lamp with a warm brass finish for workbenches.",
   price: 48,
@@ -114,7 +114,7 @@ describe("productWizardSchema", () => {
   it("maps wizard values to a create payload", () => {
     expect(wizardToCreatePayload(validBase)).toEqual({
       title: "Cedar Desk Lamp",
-      brand: "Northstock",
+      brand: "Indonesia Finance Group",
       category: "lighting",
       description: "A compact lamp with a warm brass finish for workbenches.",
       price: 48,
